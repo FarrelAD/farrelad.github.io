@@ -31,7 +31,7 @@ jobs:
           cache: 'pnpm'
 
       - name: Install dependencies
-        run: pnpm install --config.onlyBuiltDependencies='["esbuild","sharp"]'
+        run: pnpm install --frozen-lockfile
 
       - name: Build
         run: pnpm run build
