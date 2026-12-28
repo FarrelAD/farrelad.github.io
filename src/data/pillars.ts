@@ -6,14 +6,14 @@ export interface Pillar {
 export const pillars: Pillar[] = [
   {
     key: 'backend',
-    tech: ['PHP', 'Symfony', 'NestJS', 'Express.js', 'Laravel', 'MySQL', 'PostgreSQL', 'Redis', 'Docker']
+    tech: ['NestJS', 'Express.js', 'FastAPI', 'Laravel', 'MySQL', 'PostgreSQL', 'Redis', 'Docker']
   },
   {
     key: 'data',
-    tech: ['Python', 'Apache Kafka', 'TimescaleDB', 'MQTT', 'Pandas', 'ETL Pipelines']
+    tech: ['Python', 'TimescaleDB', 'MQTT', 'Pandas', 'ETL Pipelines']
   },
   {
     key: 'ai',
-    tech: ['PyTorch', 'Transformers', 'Scikit-learn', 'Milvus / Vector DBs']
+    tech: ['PyTorch', 'ONNX', 'Transformers', 'Scikit-learn',]
   }
 ];

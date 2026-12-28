@@ -70,6 +70,13 @@
         "category": "MACHINE LEARNING",
         "tags": ["PyTorch", "FastAPI", "Flask", "Express.js", "ONNX"],
         "url": "https://github.com/FarrelAD/PyTorch-Crowd-Counting-Model-Deployment"
+      },
+      {
+        "title": "Dekko: On-Device Skin Check XAI",
+        "desc": "Aplikasi Android offline dan riset PyTorch untuk skrining lesi kulit menggunakan MobileNetV3 dengan heatmap Grad-CAM single-pass yang diekspor ke ONNX Runtime Mobile.",
+        "category": "MACHINE LEARNING",
+        "tags": ["PyTorch", "ONNX", "Grad-CAM", "Kotlin", "Jetpack Compose"],
+        "url": "https://github.com/FarrelAD/dekko-mobilenetv3-xai"
       }
     ]
   },
